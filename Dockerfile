@@ -29,7 +29,7 @@
 # Base images are digest-pinned (supply-chain: a mutable tag can be
 # re-pointed at a poisoned image). Dependabot's docker ecosystem files PRs
 # that bump the digests as the tags move.
-FROM node:26-bookworm-slim@sha256:2d49d876e96237d76de412761cf05dbfe5aee325cc4406a4d41d5824c5bb8beb AS webbuilder
+FROM node:26-bookworm-slim@sha256:9e6f9357d371591e32ab6f2d8a26d63bdd0d17c29eee3f4f3e7e454d9634bf73 AS webbuilder
 WORKDIR /src/web
 COPY web/package.json web/package-lock.json ./
 RUN npm ci
