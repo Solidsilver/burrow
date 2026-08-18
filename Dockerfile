@@ -36,7 +36,7 @@ RUN npm ci
 COPY web/ ./
 RUN npm run build
 
-FROM rust:1-bookworm@sha256:77fac8b98f9f46062bb680b6d25d5bcaabfc400143952ebc572e924bcbedc3fa AS builder
+FROM rust:1-bookworm@sha256:0e2bcaef56d041a486784e54104a81aebe0da44bd03019bd70bc0401e42e4a97 AS builder
 WORKDIR /src
 COPY . .
 COPY --from=webbuilder /src/crates/burrow-daemon/web-dist crates/burrow-daemon/web-dist
